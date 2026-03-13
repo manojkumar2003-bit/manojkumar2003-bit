@@ -42,6 +42,20 @@
 
 ---
 
+## 💼 Internship Experience
+
+### 🏢 VLSI Intern — Aisemi Private Limited
+> **Feb 2026 – Aug 2026**
+
+- 🔬 Working on **RTL Design** and **Digital Design** using industry-standard tools
+- 💻 Writing and executing **Verilog-based RTL code** on **EDA Playground**
+- 🛠️ Hands-on experience with **VLSI design flows** and **digital circuit verification**
+- 📐 Exposure to real-world **digital design methodologies** and coding practices
+
+**Tools Used:** `EDA Playground` `Verilog` `RTL Design` `Digital Design`
+
+---
+
 ## 🚀 Projects
 
 ### ⚡ Solar Wireless Electric Vehicle Charging System
